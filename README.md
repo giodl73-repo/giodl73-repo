@@ -13,15 +13,15 @@ tools, and WebAssembly workbenches.
 ### Portfolio layers
 
 Read from the bottom up, from source material through reusable tools and methods
-to public workbenches, papers, media, and games. The layers group repositories
-by their primary role in the portfolio.
+to applied modeling, scholarly writing, media production, and games. The
+layers group work by purpose. Project hosts appear at every layer.
 
 ```mermaid
 flowchart BT
     sources["<b>Sources and knowledge</b><br/>ANNALS · CANON · MAXIM"]
     tools["<b>Reusable libraries and tools</b><br/>FLETCH · GRAPH · MDVIEW · METIS-CORE · TIG"]
     methods["<b>Research methods and verification</b><br/>CHARTER · LATTICE · RADIX"]
-    outputs["<b>Published work and applications</b><br/>BISECT · ICELINES · NETWORK · OSW · TAXLANE<br/>REEL · RULEYARD · SCHOLAR"]
+    outputs["<b>Applied and creative work</b><br/>Project hosts · NETWORK · TAXLANE · REEL · RULEYARD<br/>Focused repos · BISECT · ICELINES · OSW · SCHOLAR"]
     sources ~~~ tools ~~~ methods ~~~ outputs
     classDef source fill:#184451,stroke:#6fb4c1,color:#fff
     classDef tool fill:#25466b,stroke:#85b7ea,color:#fff
@@ -32,6 +32,22 @@ flowchart BT
     class methods method
     class outputs output
 ```
+
+### Explore the project hosts
+
+A project host owns a catalog of named projects. Start at the host for the
+project index, build instructions, and source. The shared launcher opens public
+workbenches and source-only quickstarts.
+
+| Project hosts | What you can find inside |
+| --- | --- |
+| [ANNALS](https://github.com/giodl73-repo/ANNALS) and [CANON](https://github.com/giodl73-repo/CANON) | Historical sources and canonical records, including FONTES in ANNALS and FLORA in CANON |
+| [GRAPH](https://github.com/giodl73-repo/GRAPH) and [MDVIEW](https://github.com/giodl73-repo/MDVIEW) | Graph and district-plan tools such as RLINE, and document tools such as MDPATH and MDPORT |
+| [CHARTER](https://github.com/giodl73-repo/CHARTER), [LATTICE](https://github.com/giodl73-repo/LATTICE), and [RADIX](https://github.com/giodl73-repo/RADIX) | Decision and review methods, context replay, and research in math and computing |
+| [NETWORK](https://github.com/giodl73-repo/NETWORK) and [TAXLANE](https://github.com/giodl73-repo/TAXLANE) | Infrastructure and territory projects such as ROUTE and TERRAIN, and fiscal modeling projects such as ANCHOR and LIFELINE |
+| [REEL](https://github.com/giodl73-repo/REEL) and [RULEYARD](https://github.com/giodl73-repo/RULEYARD) | Media production projects such as SCENE and SCORE, and games and playable experiments such as CERES |
+
+[Browse the workbenches](https://giodl73-repo.github.io/NETWORK/) · [Follow a project walkthrough](https://giodl73-repo.github.io/NETWORK/journeys.html)
 
 ### Repository guide
 
