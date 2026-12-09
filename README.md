@@ -78,6 +78,11 @@ package a document, carry a LATTICE result into WITNESS, or review a REEL assemb
 The [project-hosting standard](docs/project-hosting-standard.md) describes how
 these repositories organize projects, evidence, and releases.
 
+## Media coordination
+
+OCTAVO tracks eight media repositories. Each repository owns its own work and
+releases.
+
 ## Reach me
 
 - **Email:** giodl73@gmail.com
