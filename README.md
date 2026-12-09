@@ -30,7 +30,9 @@ records and replays how a harness used context. CHARTER’s
 provides the repository-local review convention.
 
 Project hosts link to their catalogs from the root README. The shared launcher
-links to independently deployed workbenches and source-only projects.
+links to browser workbenches and source-only quickstarts. Follow the
+[project workflows](https://giodl73-repo.github.io/NETWORK/journeys.html) to
+package a document, carry a LATTICE result into WITNESS, or review a REEL assembly.
 The [project-hosting standard](docs/project-hosting-standard.md) describes how
 these repositories organize projects, evidence, and releases.
 
