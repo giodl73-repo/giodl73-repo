@@ -33,6 +33,10 @@ NETWORK is about how people and places connect to services. A change in a corrid
 
 TAXLANE takes a similar interest in assumptions into public finance. If a proposal describes a saving, where does the figure come from? Does another proposal count the same amount? What would it take to implement the change, and what might it do to the service being paid for? The research works through evidence for spending and payment claims before using them in a fiscal scenario. The browser budget explorer is a practical place to start. You can adjust hypothetical receipts and spending, then see how those assumptions affect the financing gap. [Explore TAXLANE](https://github.com/giodl73-repo/TAXLANE) or [try the budget explorer](https://giodl73-repo.github.io/TAXLANE/).
 
+<a href="https://giodl73-repo.github.io/TAXLANE/?scenario=%7B%22lane_change_bps%22%3A%7B%22health%22%3A-1000%7D%2C%22receipts_change_bps%22%3A0%2C%22transit_share_bps%22%3A0%2C%22transit_area%22%3A0%7D"><img src="https://raw.githubusercontent.com/giodl73-repo/TAXLANE/026e4223da5de6408e14d63f17860af864260b31/docs/images/budget-explorer-scorecard.png" alt="TAXLANE budget scorecard showing a hypothetical 10 percent reduction in non-Medicare health funding" width="440"></a>
+
+*Try a hypothetical funding change in TAXLANE and see how it affects the financing gap against the FY2025 baseline.*
+
 ### Maps, boundaries, and teams
 
 BISECT asks what it would look like for a legislature or redistricting commission to draw districts in a way that staff, lawmakers, and the public could retrace. Start with Census geography and population, choose a chamber and district count, and generate a candidate map. The method treats neighboring Census units as a graph and divides it repeatedly, balancing population as it goes and considering the length of the boundaries it cuts.
