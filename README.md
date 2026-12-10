@@ -16,7 +16,7 @@ The map starts with the work you can explore: models, maps, papers, films, and g
 
 | Layer | What it contributes | Repositories |
 | --- | --- | --- |
-| **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OSW · ICELINES · SCHOLAR · REEL · RULEYARD |
+| **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · ICELINES · SCHOLAR · REEL · RULEYARD |
 | **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | CHARTER · LATTICE · RADIX |
 | **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
 | **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM |
@@ -47,9 +47,9 @@ That gives a legislative staffer a concrete map to bring into a discussion. Wher
 
 *BISECT shows how earlier splits shape the eight regions in this Minnesota research example.*
 
-Ocean States of the World is my attempt to give the ocean the kind of atlas we take for granted on land, while showing how much harder it is to map a place that moves. Most of us can name the continents and follow their borders. Ask what lies beneath the water off the same coast, which current connects it to a distant region, or where an unusual heat event is unfolding, and that familiar map runs out quickly.
+OCEANIA is my attempt to give the ocean the kind of atlas we take for granted on land, while showing how much harder it is to map a place that moves. Most of us can name the continents and follow their borders. Ask what lies beneath the water off the same coast, which current connects it to a distant region, or where an unusual heat event is unfolding, and that familiar map runs out quickly.
 
-What makes OSW worth opening is the combination. The atlas gives you provinces and depth layers to orient yourself. The motion almanac lets you follow currents and eddies across those regions. The event views add temperature and heat, with sources and dates so you can see which observations support the picture. Start with a coast you know, then see how many different geographies occupy the water beside it. [Explore the atlas](https://giodl73-repo.github.io/OSW/atlas/), [follow the currents](https://giodl73-repo.github.io/OSW/almanac/), or [look at ocean heat and events](https://giodl73-repo.github.io/OSW/event/).
+What makes OCEANIA worth opening is the combination. The atlas gives you provinces and depth layers to orient yourself. The motion almanac lets you follow currents and eddies across those regions. The event views add temperature and heat, with sources and dates so you can see which observations support the picture. Start with a coast you know, then see how many different geographies occupy the water beside it. [Explore the atlas](https://giodl73-repo.github.io/OCEANIA/atlas/), [follow the currents](https://giodl73-repo.github.io/OCEANIA/almanac/), or [look at ocean heat and events](https://giodl73-repo.github.io/OCEANIA/event/).
 
 ICELINES is for the hockey question that takes you from tonight's lineup to a season twenty years ago. The application ships with 38 NHL seasons, from 1987–88 through 2025–26, excluding the 2004–05 lockout. That history is available offline. You can look up a player's career, compare Gretzky and Lemieux across seasons, or see how a team's depth and player deployment fit together.
 
