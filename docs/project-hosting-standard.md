@@ -20,7 +20,7 @@ Use this standard when a repository owns independently identifiable projects wit
 
 ## Baseline evidence
 
-ANNALS and CHARTER distinguish source rights and review ownership. GRAPH and MDVIEW have validated library or artifact consumers. NETWORK verifies browser paths across independently deployed workbenches. REEL and TAXLANE retain release checks at the application boundary. RULEYARD preserves independent game projects alongside shared libraries. LATTICE retains deterministic replay evidence. Use these practices together when applicable to a project.
+ANNALS and CHARTER distinguish source rights and review ownership. GRAPH and MDKIT have validated library or artifact consumers. NETWORK verifies browser paths across independently deployed workbenches. REEL and TAXLANE retain release checks at the application boundary. RULEYARD preserves independent game projects alongside shared libraries. LATTICE retains deterministic replay evidence. Use these practices together when applicable to a project.
 
 ## Workbench interaction contract
 
