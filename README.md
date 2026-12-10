@@ -1,87 +1,114 @@
 # Gio Della-Libera
 
-I build research tools, simulations, and creative systems. They share a practical
-pattern: record where the evidence came from, turn it into a model or artifact,
-and make the result inspectable. Rust powers many of the libraries, command-line
-tools, and WebAssembly workbenches.
+I like building things I can poke at. How does a district map change when you
+move one boundary? What happens to a fiscal model when you require evidence for
+every claimed saving? Can a collection of sources become a paper, a film, or a
+game without losing track of where the material came from?
 
-[Explore the public workbenches](https://giodl73-repo.github.io/NETWORK/), read
-[MAXIM](https://github.com/giodl73-repo/MAXIM), or start with the repositories below.
+This is where I work through those questions. Some repositories are libraries,
+some hold years of notes and experiments, and some have a workbench you can open
+in a browser. I use Rust for many of the tools and WebAssembly when it lets a
+reader try the same code without installing anything.
 
-## The public portfolio
+[Open the public workbenches](https://giodl73-repo.github.io/NETWORK/) ·
+[Try a walkthrough](https://giodl73-repo.github.io/NETWORK/journeys.html)
 
-### Portfolio layers
+## How the portfolio fits together
 
-Read from the bottom up, from source material through reusable tools and methods
-to applied modeling, scholarly writing, media production, and games. The
-layers group work by purpose. Project hosts appear at every layer.
+Read the map from the bottom up. The layers describe what the repositories
+contribute. A single project can draw from several layers.
 
-```mermaid
-flowchart BT
-    sources["<b>Sources and knowledge</b><br/>ANNALS · CANON · MAXIM"]
-    tools["<b>Reusable libraries and tools</b><br/>FLETCH · GRAPH · MDKIT · METIS-CORE · TIG"]
-    methods["<b>Research methods and verification</b><br/>CHARTER · LATTICE · RADIX"]
-    outputs["<b>Applied and creative work</b><br/>Project hosts · NETWORK · TAXLANE · REEL · RULEYARD<br/>Focused repos · BISECT · ICELINES · OSW · SCHOLAR"]
-    sources ~~~ tools ~~~ methods ~~~ outputs
-    classDef source fill:#184451,stroke:#6fb4c1,color:#fff
-    classDef tool fill:#25466b,stroke:#85b7ea,color:#fff
-    classDef method fill:#483d70,stroke:#beafea,color:#fff
-    classDef output fill:#623758,stroke:#e6a9cd,color:#fff
-    class sources source
-    class tools tool
-    class methods method
-    class outputs output
-```
+| Layer | What it contributes | Repositories |
+| --- | --- | --- |
+| **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OSW · ICELINES · SCHOLAR · REEL · RULEYARD |
+| **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | CHARTER · LATTICE · RADIX |
+| **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
+| **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM |
 
-### Explore the project hosts
+## Sources and knowledge
 
-A project host owns a catalog of named projects. Start at the host for the
-project index, build instructions, and source. The shared launcher opens public
-workbenches and source-only quickstarts.
+I want to be able to revisit a source and understand why it was used. These
+projects approach that from three different directions: history, identity, and
+reference writing.
 
-| Project hosts | What you can find inside |
-| --- | --- |
-| [ANNALS](https://github.com/giodl73-repo/ANNALS) and [CANON](https://github.com/giodl73-repo/CANON) | Historical sources and canonical records, including FONTES in ANNALS and FLORA in CANON |
-| [GRAPH](https://github.com/giodl73-repo/GRAPH) and [MDKIT](https://github.com/giodl73-repo/MDKIT) | Graph and district-plan tools such as RLINE, and document tools such as MDPATH and MDPORT |
-| [CHARTER](https://github.com/giodl73-repo/CHARTER), [LATTICE](https://github.com/giodl73-repo/LATTICE), and [RADIX](https://github.com/giodl73-repo/RADIX) | Decision and review methods, context replay, and research in math and computing |
-| [NETWORK](https://github.com/giodl73-repo/NETWORK) and [TAXLANE](https://github.com/giodl73-repo/TAXLANE) | Infrastructure and territory projects such as ROUTE and TERRAIN, and fiscal modeling projects such as ANCHOR and LIFELINE |
-| [REEL](https://github.com/giodl73-repo/REEL) and [RULEYARD](https://github.com/giodl73-repo/RULEYARD) | Media production projects such as SCENE and SCORE, and games and playable experiments such as CERES |
+- **ANNALS** is where I work on the history of people, institutions, and
+  language. FONTES records source authority and reuse decisions. LUCIA,
+  DUCHY, and LEXIS explore historical lives, institutions, and language.
+  [ANNALS](https://github.com/giodl73-repo/ANNALS)
+- **CANON** explores how records about the same subject stay connected as
+  names, sources, and versions change. FAUNA and FLORA are concrete examples
+  within its six domain catalogs. [CANON](https://github.com/giodl73-repo/CANON)
+- **MAXIM** is the reference library. It is a place to start reading about a
+  topic and follow the references into more detail.
+  [MAXIM](https://github.com/giodl73-repo/MAXIM)
 
-[Browse the workbenches](https://giodl73-repo.github.io/NETWORK/) · [Follow a project walkthrough](https://giodl73-repo.github.io/NETWORK/journeys.html)
+## Reusable libraries and tools
 
-### Repository guide
+Several projects need the same basics: fetch a source, point to the relevant
+part of a document, work with a graph, or tell which version of an asset was used.
 
-| Area | Repositories |
-| --- | --- |
-| Sources and knowledge | [ANNALS](https://github.com/giodl73-repo/ANNALS) hosts historical research and source custody, including FONTES and RUINS. [MAXIM](https://github.com/giodl73-repo/MAXIM) publishes reference guides. [FLETCH](https://github.com/giodl73-repo/FLETCH) handles acquisition and caching. [CANON](https://github.com/giodl73-repo/CANON) brings identity and six domain catalogs together. |
-| Documents, context, and verification | [MDKIT](https://github.com/giodl73-repo/MDKIT) selects, validates, and packages documents. [LATTICE](https://github.com/giodl73-repo/LATTICE) makes AI context and replay auditable. [CHARTER](https://github.com/giodl73-repo/CHARTER) houses decision and review methods, including ROLES, SIGNALS, and STACK-AND-TRACK. |
-| Algorithms and research | [GRAPH](https://github.com/giodl73-repo/GRAPH) provides graph and district-plan libraries. [METIS-CORE](https://github.com/giodl73-repo/METIS-CORE) implements graph partitioning in Rust. [RADIX](https://github.com/giodl73-repo/RADIX) houses math, computing, and physics research. |
-| Applied modeling | [NETWORK](https://github.com/giodl73-repo/NETWORK) covers infrastructure and territory planning. [TAXLANE](https://github.com/giodl73-repo/TAXLANE) models public finance. [BISECT](https://github.com/giodl73-repo/BISECT) studies redistricting. [OSW](https://github.com/giodl73-repo/OSW) maps ocean systems. [ICELINES](https://github.com/giodl73-repo/ICELINES) analyzes NHL rosters and performance. |
-| Scholarly writing | [SCHOLAR](https://github.com/giodl73-repo/SCHOLAR) supports the full paper workflow from drafting through review, revision, and submission. |
-| Creative production and games | [REEL](https://github.com/giodl73-repo/REEL) builds media production workflows. [RULEYARD](https://github.com/giodl73-repo/RULEYARD) houses games and playable experiments. [TIG](https://github.com/giodl73-repo/TIG) manages asset relationships, versions, and lifecycle. |
+- **MDKIT** brings together document addressing, selection, validation, and
+  transfer. Try `mdkit build` to turn a Markdown guide into HTML with PROOF,
+  or browse MDPATH for document references and MDPORT for portable bundles.
+  [MDKIT](https://github.com/giodl73-repo/MDKIT)
+- **GRAPH** collects graph and district-plan tools. Its projects cover graph
+  data, district-plan analysis, and counting and audit libraries.
+  **METIS-CORE** is the Rust implementation of METIS graph partitioning.
+  [GRAPH](https://github.com/giodl73-repo/GRAPH) ·
+  [METIS-CORE](https://github.com/giodl73-repo/METIS-CORE)
+- **FLETCH** handles fetching and caching source material. **TIG** tracks how
+  assets relate to one another and how they change over time, using Git and
+  git-annex. [FLETCH](https://github.com/giodl73-repo/FLETCH) ·
+  [TIG](https://github.com/giodl73-repo/TIG)
 
-## How the pieces connect
+## Research methods and verification
 
-[FONTES in ANNALS](https://github.com/giodl73-repo/ANNALS/tree/main/projects/fontes)
-records source authority, permissions, and reuse decisions. MDKIT can address
-and package documentary evidence. GRAPH supplies graph kernels to MDKIT and
-supports territory analysis in NETWORK. LATTICE’s
-[WITNESS project](https://github.com/giodl73-repo/LATTICE/tree/main/projects/witness)
-records and replays how a harness used context. CHARTER’s
-[ROLES project](https://github.com/giodl73-repo/CHARTER/tree/main/projects/roles)
-provides the repository-local review convention.
+I want a reviewer to see the assumptions, rerun a case, or trace a decision
+back to the evidence that prompted it.
 
-Project hosts link to their catalogs from the root README. The shared launcher
-links to browser workbenches and source-only quickstarts. Follow the
-[project workflows](https://giodl73-repo.github.io/NETWORK/journeys.html) to
-package a document, carry a LATTICE result into WITNESS, or review a REEL assembly.
-The [project-hosting standard](docs/project-hosting-standard.md) describes how
-these repositories organize projects, evidence, and releases.
+- **CHARTER** brings together reusable practices for work agreements,
+  review, guides, and verification. Start with ROLES for review ownership,
+  GUIDE for task walkthroughs, or SCENARIUM for repeatable scenarios.
+  [CHARTER](https://github.com/giodl73-repo/CHARTER)
+- **LATTICE** explores how to assemble and inspect the context an AI system
+  uses. Its WITNESS project records and replays how a harness used that
+  context. [LATTICE](https://github.com/giodl73-repo/LATTICE)
+- **RADIX** is my lab for mathematics, experimental computing, and
+  computational physics. It brings together projects including ROOT,
+  SQUAREBIT, and MISER. [RADIX](https://github.com/giodl73-repo/RADIX)
 
-## Media coordination
+## Applied and creative work
 
-OCTAVO tracks eight media repositories. Each repository owns its own work and
-releases.
+This is where the abstractions meet a subject. Sometimes the result is a
+model you can interrogate. Sometimes it is a workflow for making something.
+
+- **NETWORK** looks at how infrastructure and territory fit together across
+  transport, communications, water, and utilities. ROUTE, PACKET, and TERRAIN
+  offer different ways into that work. **TAXLANE** examines public spending,
+  payment integrity, and tax design, with explicit evidence requirements for
+  claims about savings. [NETWORK](https://github.com/giodl73-repo/NETWORK) ·
+  [TAXLANE](https://github.com/giodl73-repo/TAXLANE)
+- **BISECT** explores redistricting algorithms. **OSW**, Ocean States of the
+  World, maps ocean provinces alongside waters, currents, fronts, and depth
+  layers. **ICELINES** studies NHL rosters and performance through depth
+  charts, rankings, and trade analysis. [BISECT](https://github.com/giodl73-repo/BISECT) ·
+  [OSW](https://github.com/giodl73-repo/OSW) ·
+  [ICELINES](https://github.com/giodl73-repo/ICELINES)
+- **SCHOLAR** supports the full life of a research paper, from drafting and
+  review through revision and submission.
+  [SCHOLAR](https://github.com/giodl73-repo/SCHOLAR)
+- **REEL** is the film and video lab. SCENE and SCORE are entry points into
+  how a production comes together. **RULEYARD** is where I explore game
+  rules and playable experiments such as CERES, HUNT, and TIGRIS.
+  [REEL](https://github.com/giodl73-repo/REEL) ·
+  [RULEYARD](https://github.com/giodl73-repo/RULEYARD)
+
+If a repository contains several named projects, its project index is the best
+place to find their source, guides, and workbenches. The
+[project-hosting standard](docs/project-hosting-standard.md) explains how those
+pieces are organized. The [walkthroughs](https://giodl73-repo.github.io/NETWORK/journeys.html)
+show how to package a document, carry a LATTICE result into WITNESS, or review a
+REEL assembly. OCTAVO coordinates the separate media repositories.
 
 ## Reach me
 
