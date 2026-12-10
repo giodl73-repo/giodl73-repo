@@ -6,6 +6,10 @@ The repositories here span historical research, mathematics, public finance, inf
 
 I use Rust for many of the libraries and command-line tools. When a project makes sense as a browser workbench, WebAssembly can bring the same implementation to a reader who just wants to try a case. Some projects are best approached through the source or the paper. Others make more sense once you have changed an input and seen a result. [Open the public workbenches](https://giodl73-repo.github.io/NETWORK/) or [try a walkthrough](https://giodl73-repo.github.io/NETWORK/journeys.html).
 
+<a href="https://giodl73-repo.github.io/OSW/almanac/"><img src="https://raw.githubusercontent.com/giodl73-repo/OSW/0137b2e9c4bde0a23aab8414547caecdde3f8ee9/figures/motion-dashboard-beck-world-review.png" alt="World map from Ocean States of the World showing labeled currents and eddy records" width="880"></a>
+
+*The OSW motion almanac puts named ocean currents and eddy records on a single world map.*
+
 ## How the portfolio fits together
 
 The map starts with the work you can explore: models, maps, papers, films, and games. Below that are the methods I use to test ideas, the tools that support more than one project, and the sources those projects draw on. The sections follow that same order.
@@ -35,6 +39,10 @@ BISECT asks what it would look like for a legislature or redistricting commissio
 
 That gives a legislative staffer a concrete map to bring into a discussion. Where did the lines fall? How closely do district populations match? Which counties were split? Could a reviewer rerun the same setup and trace the result back to its inputs? BISECT brings map generation, analysis, reporting, and recorded evidence into one research workflow. The maps can inform deliberation, while the legislature or commission retains responsibility for its criteria, public process, and final decision. [Explore BISECT](https://github.com/giodl73-repo/BISECT) or [follow the Vermont example](https://github.com/giodl73-repo/BISECT/tree/main/examples/vermont-2020-walkthrough).
 
+<a href="https://github.com/giodl73-repo/BISECT"><img src="https://raw.githubusercontent.com/giodl73-repo/BISECT/ec4332ee20e4bb3eab6393aac44e22d5b128c5f2/docs/figures/minnesota_round_3.png" alt="BISECT research map of Minnesota after three rounds of splitting, with eight numbered regions" width="420"></a>
+
+*BISECT shows how earlier splits shape the eight regions in this Minnesota research example.*
+
 Ocean States of the World is my attempt to give the ocean the kind of atlas we take for granted on land, while showing how much harder it is to map a place that moves. Most of us can name the continents and follow their borders. Ask what lies beneath the water off the same coast, which current connects it to a distant region, or where an unusual heat event is unfolding, and that familiar map runs out quickly.
 
 What makes OSW worth opening is the combination. The atlas gives you provinces and depth layers to orient yourself. The motion almanac lets you follow currents and eddies across those regions. The event views add temperature and heat, with sources and dates so you can see which observations support the picture. Start with a coast you know, then see how many different geographies occupy the water beside it. [Explore the atlas](https://giodl73-repo.github.io/OSW/atlas/), [follow the currents](https://giodl73-repo.github.io/OSW/almanac/), or [look at ocean heat and events](https://giodl73-repo.github.io/OSW/event/).
@@ -42,6 +50,10 @@ What makes OSW worth opening is the combination. The atlas gives you provinces a
 ICELINES is for the hockey question that takes you from tonight's lineup to a season twenty years ago. The application ships with 38 NHL seasons, from 1987–88 through 2025–26, excluding the 2004–05 lockout. That history is available offline. You can look up a player's career, compare Gretzky and Lemieux across seasons, or see how a team's depth and player deployment fit together.
 
 RINKCRAFT adds a closer look at player profiles. Pick a skater or goalie and a span of seasons to see how the numbers changed, with source information and missing statistics carried through. The Rink brings the other views into a hockey-shaped tour, from league and team views to offense, defense, goaltending, fantasy decisions, and what-if forecasts. [Tour ICELINES](https://giodl73-repo.github.io/ICELINES/), [try a historical comparison](https://github.com/giodl73-repo/ICELINES/blob/master/docs/guides/05-comps-history.md), or [read how RINKCRAFT profiles work](https://github.com/giodl73-repo/ICELINES/blob/master/design/specs/rinkcraft-stat-profile.md).
+
+<a href="https://giodl73-repo.github.io/ICELINES/"><img src="https://raw.githubusercontent.com/giodl73-repo/ICELINES/12311bda954225efab337ffe5176db5e4ce41b19/context/waves/2026-10-03-browser-wasm/screenshots/pulse-37-analysis-desktop.png" alt="ICELINES browser workbench ranking 100-point NHL skaters for the 2024–25 regular season" width="560"></a>
+
+*ICELINES filters the 2024–25 league leaders and shows their scoring pace over 82 games.*
 
 ### Making papers, films, and games
 
