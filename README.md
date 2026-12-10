@@ -31,7 +31,9 @@ TAXLANE takes a similar interest in assumptions into public finance. If a propos
 
 ### Maps, boundaries, and teams
 
-BISECT is focused on redistricting algorithms. I am interested in what a way of drawing boundaries chooses to optimize, what it leaves to other rules, and how those choices appear on a map. This is a natural companion to the lower-level graph and district-plan work. It gives you a specific problem to read about alongside the libraries that handle more general operations. [Explore BISECT](https://github.com/giodl73-repo/BISECT).
+BISECT asks what it would look like for a legislature or redistricting commission to draw districts in a way that staff, lawmakers, and the public could retrace. Start with Census geography and population, choose a chamber and district count, and generate a candidate map. The method treats neighboring Census units as a graph and divides it repeatedly, balancing population as it goes and considering the length of the boundaries it cuts.
+
+That gives a legislative staffer a concrete map to bring into a discussion. Where did the lines fall? How closely do district populations match? Which counties were split? Could a reviewer rerun the same setup and trace the result back to its inputs? BISECT brings map generation, analysis, reporting, and recorded evidence into one research workflow. The maps can inform deliberation, while the legislature or commission retains responsibility for its criteria, public process, and final decision. [Explore BISECT](https://github.com/giodl73-repo/BISECT) or [follow the Vermont example](https://github.com/giodl73-repo/BISECT/tree/main/examples/vermont-2020-walkthrough).
 
 Ocean States of the World, or OSW, starts from a different kind of map. Ocean provinces can give a reader an initial orientation. Waters, currents, fronts, and depth layers add relationships that cross or sit beneath those outlines. The atlas is a way to explore several geographies of the same water at once. [Explore OSW](https://github.com/giodl73-repo/OSW).
 
