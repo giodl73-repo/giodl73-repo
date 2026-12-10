@@ -6,9 +6,9 @@ The repositories here span historical research, mathematics, public finance, inf
 
 I use Rust for many of the libraries and command-line tools. When a project makes sense as a browser workbench, WebAssembly can bring the same implementation to a reader who just wants to try a case. Some projects are best approached through the source or the paper. Others make more sense once you have changed an input and seen a result. [Open the public workbenches](https://giodl73-repo.github.io/NETWORK/) or [try a walkthrough](https://giodl73-repo.github.io/NETWORK/journeys.html).
 
-<a href="https://giodl73-repo.github.io/OSW/almanac/"><img src="https://raw.githubusercontent.com/giodl73-repo/OSW/0137b2e9c4bde0a23aab8414547caecdde3f8ee9/figures/motion-dashboard-beck-world-review.png" alt="World map from Ocean States of the World showing labeled currents and eddy records" width="880"></a>
+<a href="https://github.com/giodl73-repo/NETWORK/tree/main/projects/route"><img src="https://raw.githubusercontent.com/giodl73-repo/NETWORK/2c02e8e769f581bbfa25faa18681d620de1811e4/projects/route/maps/beck-schematic.png" alt="Continental Metro from ROUTE, with colored lines for major U.S. Interstate freight corridors and circles for transfer hubs" width="880"></a>
 
-*The OSW motion almanac puts named ocean currents and eddy records on a single world map.*
+*The Continental Metro from ROUTE draws major U.S. Interstate freight corridors like a subway map. Select the map to explore the Interstate 2.0 project.*
 
 ## How the portfolio fits together
 
