@@ -51,9 +51,9 @@ ICELINES is for the hockey question that takes you from tonight's lineup to a se
 
 RINKCRAFT adds a closer look at player profiles. Pick a skater or goalie and a span of seasons to see how the numbers changed, with source information and missing statistics carried through. The Rink brings the other views into a hockey-shaped tour, from league and team views to offense, defense, goaltending, fantasy decisions, and what-if forecasts. [Tour ICELINES](https://giodl73-repo.github.io/ICELINES/), [try a historical comparison](https://github.com/giodl73-repo/ICELINES/blob/master/docs/guides/05-comps-history.md), or [read how RINKCRAFT profiles work](https://github.com/giodl73-repo/ICELINES/blob/master/design/specs/rinkcraft-stat-profile.md).
 
-<a href="https://giodl73-repo.github.io/ICELINES/"><img src="https://raw.githubusercontent.com/giodl73-repo/ICELINES/12311bda954225efab337ffe5176db5e4ce41b19/context/waves/2026-10-03-browser-wasm/screenshots/pulse-37-analysis-desktop.png" alt="ICELINES browser workbench ranking 100-point NHL skaters for the 2024–25 regular season" width="560"></a>
+<a href="https://rinkcraft-nhl-preview.ivoryorchid34.chatgpt.site/?player=8477492&amp;season=20242025&amp;theme=ice"><img src="assets/rinkcraft-mackinnon-2024-25.png" alt="Nathan MacKinnon’s RINKCRAFT card for the 2024–25 season, showing his playing tendencies, skating speed, scoring rates, and deployment" width="680"></a>
 
-*ICELINES filters the 2024–25 league leaders and shows their scoring pace over 82 games.*
+*Open Nathan MacKinnon’s 2024–25 RINKCRAFT card to inspect his scoring, skating speed, and usage, or switch seasons to see what changed.*
 
 ### Making papers, films, and games
 
