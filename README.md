@@ -19,7 +19,7 @@ The map starts with the work you can explore: models, maps, papers, films, and g
 | **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · ICELINES · SCHOLAR · REEL · RULEYARD |
 | **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | CHARTER · LATTICE · RADIX |
 | **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
-| **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM |
+| **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM · DEWEY |
 
 The map shows what the repositories contribute. A paper can use several layers at once. It might draw on material whose provenance is recorded in ANNALS, use a document tool to identify a passage, and rely on a CHARTER scenario to explain what a model did. A game might start as an experiment in RULEYARD and uncover a need for a better way to represent a replay. Those are ways to navigate the work. Each repository explains which parts it actually uses.
 
@@ -108,6 +108,8 @@ ANNALS is where I explore the histories of people, institutions, and language. L
 CANON takes up the identity problem. Imagine finding a subject in two records with different names, or seeing the same name used decades apart. To connect the records responsibly, you need a source-backed reason to believe they concern the same entity and a way to represent what changed over time. CANON holds that identity and continuity work at the root. Domain projects such as FAUNA and FLORA own the records and examples that give the problem a concrete shape. Start in the browser with a domain such as plants or animals, then look at how the catalog connects a subject to the sources that support its identity. [Explore CANON](https://github.com/giodl73-repo/CANON) or [open its workbenches](https://giodl73-repo.github.io/CANON/).
 
 MAXIM is an encyclopedia organized as a set of volumes. The opening volume starts with water, fire, shelter, food, and healing, and even considers how you could copy the books by hand. Other volumes use maps and broad overviews to help you find your bearings before drilling into a topic. If you are curious where this project begins, the first volume gives a better answer than a list of subjects ever could. [Start with Volume 0](https://github.com/giodl73-repo/MAXIM/tree/master/read-this-first) or [browse MAXIM](https://github.com/giodl73-repo/MAXIM).
+
+DEWEY is a Rust CLI that audits Dewey-classified collections from local TSV files. It compares catalogs, projects the effect of adding a batch, and reports what changed between snapshots. MAXIM was the first collection tested with it. [Try the synthetic catalog comparison](https://github.com/giodl73-repo/DEWEY#first-task).
 
 ## A way to read across the layers
 
