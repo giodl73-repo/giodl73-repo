@@ -16,7 +16,7 @@ The map starts with the work you can explore: models, maps, papers, films, and g
 
 | Layer | What it contributes | Repositories |
 | --- | --- | --- |
-| **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · ICELINES · SCHOLAR · REEL · RULEYARD |
+| **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · [CADENCE](#sky-ocean-and-earth-history) · ICELINES · SCHOLAR · REEL · RULEYARD |
 | **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | CHARTER · LATTICE · RADIX |
 | **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
 | **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM · DEWEY |
@@ -58,6 +58,10 @@ RINKCRAFT adds a closer look at player profiles. Pick a skater or goalie and a s
 <a href="https://rinkcraft-nhl-preview.ivoryorchid34.chatgpt.site/?player=8477492&amp;season=20242025&amp;theme=ice"><img src="assets/rinkcraft-mackinnon-2024-25.png" alt="Nathan MacKinnon’s RINKCRAFT card for the 2024–25 season, showing his playing tendencies, skating speed, scoring rates, and deployment" width="680"></a>
 
 *Open Nathan MacKinnon’s 2024–25 RINKCRAFT card to inspect his scoring, skating speed, and usage, or switch seasons to see what changed.*
+
+### Sky, ocean, and Earth history
+
+CADENCE is an interactive research atlas for cycles in the sky and oceans and their timing against Earth history. It brings together Earth’s precessions and ice-age records, seasonal ocean currents, and the changing shapes of familiar star patterns. Its Rust-powered browser tools let a reader ask when several events last lined up and see how that answer changes with the model or timing tolerance. CADENCE is in development, with public access pending.
 
 ### Making papers, films, and games
 
