@@ -61,7 +61,7 @@ RINKCRAFT adds a closer look at player profiles. Pick a skater or goalie and a s
 
 ### Sky, ocean, and Earth history
 
-CADENCE is an interactive research atlas for cycles in the sky and oceans and their timing against Earth history. It brings together Earth’s precessions and ice-age records, seasonal ocean currents, and the changing shapes of familiar star patterns. Its Rust-powered browser tools let a reader ask when several events last lined up and see how that answer changes with the model or timing tolerance. CADENCE is in development, with public access pending.
+CADENCE is an interactive research atlas for cycles in the sky and oceans and their timing against Earth history. It brings together Earth’s precessions and ice-age records, seasonal ocean currents, and the changing shapes of familiar star patterns. Its Rust-powered browser tools let a reader ask when several events last lined up and see how that answer changes with the model or timing tolerance. [Open the CADENCE atlas](https://giodl73-repo.github.io/CADENCE/), [try an overlap search](https://giodl73-repo.github.io/CADENCE/overlap.html), or [browse the source and methods](https://github.com/giodl73-repo/CADENCE).
 
 ### Making papers, films, and games
 
