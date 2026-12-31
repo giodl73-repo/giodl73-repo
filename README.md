@@ -17,7 +17,7 @@ The map starts with the work you can explore: models, maps, papers, films, and g
 | Layer | What it contributes | Repositories |
 | --- | --- | --- |
 | **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · [CADENCE](#sky-ocean-and-earth-history) · ICELINES · SCHOLAR · REEL · RULEYARD |
-| **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | CHARTER · LATTICE · RADIX |
+| **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | [CONTACT](https://github.com/giodl73-repo/CONTACT) · CHARTER · LATTICE · RADIX |
 | **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
 | **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM · LEXICON · DEWEY |
 
@@ -72,6 +72,8 @@ REEL is my film and video lab. If you want to see how a project fits together be
 RULEYARD is where I work on games and playable experiments. I enjoy the point where a written rule becomes something you can actually try and discover where your explanation was incomplete. AMAZE works with escape rooms, clues, and locks. TIGRIS explores board games, scenarios, and turns. Other projects such as CERES and HUNT give the collection more places to test how a ruleset is presented and how play is recorded. Each game keeps its own rules and release decisions. Shared tools help capture what happened so a player or reviewer can revisit it. [Explore RULEYARD](https://github.com/giodl73-repo/RULEYARD).
 
 ## Research methods and verification
+
+CONTACT is the Contact Studies research library. It asks why contact can lead to cooperation or conflict and how to tell what the evidence supports. Browse 100 modules, follow a claim to its source, or search inside the readings with Rust and WebAssembly. [Open Contact Studies](https://giodl73-repo.github.io/CONTACT/) · [Browse the repo](https://github.com/giodl73-repo/CONTACT).
 
 A result often looks cleaner than the process that produced it. By the time a demo is ready, the false starts, judgment calls, and awkward boundary cases are easy to forget. I want the finished work to leave a trail that a reviewer can use. The review should expose enough of the method that someone can challenge a particular assumption or rerun a case without first reconstructing the whole project.
 
