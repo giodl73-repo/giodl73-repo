@@ -31,7 +31,7 @@ the distinctions a reader needs. More factors are not automatically better,
 and implementation mechanisms do not become universal definitions merely
 because they are familiar.
 
-Start at the [LEXICON repository](https://github.com/giodl73-repo/LEXICON).
+Start with the [published books](https://giodl73-repo.github.io/LEXICON/) or browse the [standalone LEXICON repository](https://github.com/giodl73-repo/LEXICON) for Factor Tables, Atlas cases, and source. The [inspector](https://giodl73-repo.github.io/LEXICON/inspector/) checks supplied interchange.
 Its repository README owns current corpus counts and validation evidence;
 independent reader evidence remains a separate external-usability gate.
 
