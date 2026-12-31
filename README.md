@@ -73,7 +73,7 @@ RULEYARD is where I work on games and playable experiments. I enjoy the point wh
 
 ## Research methods and verification
 
-CONTACT is the Contact Studies research library. It asks why contact can lead to cooperation or conflict and how to tell what the evidence supports. Browse 100 modules, follow a claim to its source, or search inside the readings with Rust and WebAssembly. [Open Contact Studies](https://giodl73-repo.github.io/CONTACT/) · [Browse the repo](https://github.com/giodl73-repo/CONTACT).
+CONTACT is the Contact Studies research library. It asks why contact can lead to cooperation or conflict and how to tell what the evidence supports. Browse 117 modules, follow a claim to its source, or search inside the readings with Rust and WebAssembly. [Open Contact Studies](https://giodl73-repo.github.io/CONTACT/) · [Browse the repo](https://github.com/giodl73-repo/CONTACT).
 
 A result often looks cleaner than the process that produced it. By the time a demo is ready, the false starts, judgment calls, and awkward boundary cases are easy to forget. I want the finished work to leave a trail that a reviewer can use. The review should expose enough of the method that someone can challenge a particular assumption or rerun a case without first reconstructing the whole project.
 
