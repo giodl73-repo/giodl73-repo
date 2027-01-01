@@ -17,7 +17,7 @@ The map starts with the work you can explore: models, maps, papers, films, and g
 | Layer | What it contributes | Repositories |
 | --- | --- | --- |
 | **Applied and creative work** | Maps, models, papers, films, and games you can explore | NETWORK · TAXLANE · BISECT · OCEANIA · [CADENCE](#sky-ocean-and-earth-history) · ICELINES · SCHOLAR · REEL · RULEYARD |
-| **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | [CONTACT](https://github.com/giodl73-repo/CONTACT) · CHARTER · LATTICE · RADIX |
+| **Research methods and verification** | Ways to test ideas, review decisions, and replay what happened | [CONTACT](https://github.com/giodl73-repo/CONTACT) · CHARTER · LATTICE · RADIX · [TENSOR](https://giodl73-repo.github.io/TENSOR/) |
 | **Reusable libraries and tools** | Graph algorithms, document workflows, and tools for fetching and tracking assets | GRAPH · METIS-CORE · MDKIT · FLETCH · TIG |
 | **Sources and knowledge** | Historical sources, stable identities, and reference material | ANNALS · CANON · MAXIM · LEXICON · DEWEY |
 
@@ -82,6 +82,8 @@ CHARTER collects practices that apply across repositories. ROLES makes it explic
 LATTICE asks a related question about AI systems. If a tool saw some parts of a collection and left other parts out, can you reconstruct the selection? That matters when two runs come to different conclusions. You want to know what each run could see, how its context was assembled, and what changed between runs. LATTICE provides primitives for selecting and explaining context. WITNESS records and replays how a harness used it, giving a reviewer a concrete run to inspect. [Explore LATTICE](https://github.com/giodl73-repo/LATTICE).
 
 RADIX is the place I give mathematical and computational experiments room to develop. ROOT, SQUAREBIT, OXIGEN, MISER, and CONTOUR sit together because I often want to compare how a question is represented, what an implementation can compute, and what the result gives me reason to believe. These projects range across mathematics, experimental computing, and computational physics. SQUAREBIT is a concrete example. It asks what computing would look like with a cell whose four states sit at the corners of a square, then makes that idea executable so you can see what the representation buys you. [Read the SQUAREBIT experiment](https://github.com/giodl73-repo/RADIX/tree/main/projects/squarebit). [Explore RADIX](https://github.com/giodl73-repo/RADIX).
+
+TENSOR began in RADIX with a question. How can a curve have eight points over both the field of five elements and the field of seven, yet give different coefficients in a modular form? [Try the point grid](https://giodl73-repo.github.io/TENSOR/one-curve.html#count), predict a new count and see what the calculation can establish. The [1,000-lesson course](https://giodl73-repo.github.io/TENSOR/) runs from undergraduate algebra through the Langlands program and arithmetic tensor geometry. Its [own repository](https://github.com/giodl73-repo/TENSOR) includes the lesson rubric and checks.
 
 ## Reusable libraries and tools
 
