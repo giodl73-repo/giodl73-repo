@@ -12,6 +12,7 @@ keep it honest with rubrics, panels, provenance, and executable validation.
 | [DEWEY](https://github.com/giodl73-repo/DEWEY) | Rust CLI for auditing Dewey classifications, comparing catalogs, projecting additions, and reviewing snapshot changes. |
 | [CERES](https://github.com/giodl73-repo/CERES) | Local production atlas for evaluating modern artisan-production equipment and civic-scale viability. |
 | [LEXICON](https://github.com/giodl73-repo/LEXICON) | Factor-preserving reference system for separating senses, comparing decompositions, and retaining evidence and constraints. |
+| [TENSOR](https://github.com/giodl73-repo/TENSOR) | [Ten books of mathematics](https://giodl73-repo.github.io/TENSOR/) connect point counts, modular forms and tensors. Start with a prediction, try a new case and identify the theorem that justifies the comparison. |
 | [TAXLANE](https://github.com/giodl73-repo/TAXLANE) | Evidence-gated federal spending and income-tax analysis: fifteen tracks, one accounting spine, and a rate result that refuses unsupported savings. |
 
 ## LEXICON highlight
